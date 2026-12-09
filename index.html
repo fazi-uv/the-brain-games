@@ -2092,7 +2092,6 @@ function initMerge(){
   function newGame(){
     grid = [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]];
     score = 0; moves = 0; won = false; over = false;
-    try { best = (typeof bests !== "undefined" && bests["merge"]) || 0; } catch(e){ best = 0; }
     spawn(); spawn(); render(null);
     $("mgMsg").innerHTML = "Swipe or use the arrow keys to slide the tiles. Merge matching numbers to reach <b>2048</b>.";
   }
