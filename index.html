@@ -443,7 +443,7 @@
           <input id="gameSearch" type="search" placeholder="Search games by name…" aria-label="Search games by name" autocomplete="off" />
         </label>
         <div class="stats">
-          <div class="stat"><b>12</b><small>Games Live</small></div>
+          <div class="stat"><b>13</b><small>Games Live</small></div>
           <div class="stat"><b>1–3 min</b><small>Per Game</small></div>
           <div class="stat"><b>0</b><small>Downloads</small></div>
           <div class="stat"><b>Touch</b><small>First Design</small></div>
@@ -2092,6 +2092,7 @@ function initMerge(){
   function newGame(){
     grid = [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]];
     score = 0; moves = 0; won = false; over = false;
+    try { best = (typeof bests !== "undefined" && bests["merge"]) || 0; } catch(e){ best = 0; }
     spawn(); spawn(); render(null);
     $("mgMsg").innerHTML = "Swipe or use the arrow keys to slide the tiles. Merge matching numbers to reach <b>2048</b>.";
   }
