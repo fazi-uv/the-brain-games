@@ -2286,7 +2286,7 @@ function initArrow(){
 function initMines(){
   var LEVELS = [ { rows:9, cols:9, mines:10 }, { rows:12, cols:12, mines:24 }, { rows:14, cols:14, mines:40 } ];
   var level = 1, rows = 0, cols = 0, mineCount = 0, board = [], revealed = 0, flags = 0;
-  var started = false, over = false, won = false, seconds = 0, flagMode = false;
+  var started = false, over = false, won = false, seconds = 0, flagMode = false, tickId = null;
   var cur = { r:0, c:0 };
   var best = 0; try { best = (typeof bests !== "undefined" && bests["mines"]) || 0; } catch(e){ best = 0; }
   if(minesKeyH){ document.removeEventListener("keydown", minesKeyH); minesKeyH = null; }
@@ -2299,6 +2299,7 @@ function initMines(){
     '<p class="msg center" id="msMsg">Tap a square to reveal it. The number tells you how many mines touch that square — flag the mines, clear the rest.</p>' +
     '<p class="center" id="msNext" hidden style="margin-bottom:12px"><button class="big-btn" id="msNextBtn" type="button">Next Level \u2192</button></p>';
   function build(){
+    if(tickId){ clearInterval(tickId); tickId = null; }
     var cfg = LEVELS[level - 1];
     rows = cfg.rows; cols = cfg.cols; mineCount = cfg.mines;
     board = []; revealed = 0; flags = 0; started = false; over = false; won = false; seconds = 0; cur = { r:0, c:0 };
@@ -2389,7 +2390,7 @@ function initMines(){
   }
   function startTimer(){
     if(started) return; started = true;
-    every(function(){
+    tickId = every(function(){
       if(over || won) return;
       seconds++;
       var t = $("msTime"); if(t) t.textContent = seconds + "s";
@@ -2411,6 +2412,8 @@ function initMines(){
     sfx("tap");
     paintCell(r, c);
     $("msLeft").textContent = mineCount - flags;
+    var left = rows * cols - mineCount - revealed;
+    $("msMsg").textContent = left + " safe squares left. " + (mineCount - flags) + " mines still unflagged.";
   }
   function cellReveal(idx){
     var r = Math.floor(idx / cols), c = idx % cols;
