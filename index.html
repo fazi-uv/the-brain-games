@@ -463,7 +463,7 @@
           <input id="gameSearch" type="search" placeholder="Search games by name…" aria-label="Search games by name" autocomplete="off" />
         </label>
         <div class="stats">
-          <div class="stat"><b>14</b><small>Games Live</small></div>
+          <div class="stat"><b>15</b><small>Games Live</small></div>
           <div class="stat"><b>1–3 min</b><small>Per Game</small></div>
           <div class="stat"><b>0</b><small>Downloads</small></div>
           <div class="stat"><b>Touch</b><small>First Design</small></div>
@@ -2563,6 +2563,7 @@ function initBreakout(){
   }
   function setScore(v){
     score = v;
+    try { best = Math.max(best, bests["breakout"] || 0); } catch(e){}
     $("boScore").textContent = score;
     $("boBest").textContent = Math.max(best, score);
   }
