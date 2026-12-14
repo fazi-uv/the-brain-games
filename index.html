@@ -11,20 +11,20 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-<title>The Brain Games — Seventeen Quick Games, One Website</title>
-<meta name="description" content="The Brain Games — seventeen quick focus, memory and logic games in one free website. No download, no account." />
+<title>The Brain Games — Eighteen Quick Games, One Website</title>
+<meta name="description" content="The Brain Games — eighteen quick focus, memory and logic games in one free website. No download, no account." />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#05060A" />
 <link rel="canonical" href="https://www.thebraingames.online/" />
 <link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="The Brain Games — Seventeen Quick Games, One Website" />
-<meta property="og:description" content="Seventeen quick focus, memory and logic games in one free website. No download, no account." />
+<meta property="og:title" content="The Brain Games — Eighteen Quick Games, One Website" />
+<meta property="og:description" content="Eighteen quick focus, memory and logic games in one free website. No download, no account." />
 <meta property="og:url" content="https://www.thebraingames.online/" />
 <meta property="og:image" content="https://www.thebraingames.online/apple-touch-icon.png" />
 <meta name="twitter:card" content="summary" />
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebSite", "name": "The Brain Games", "url": "https://www.thebraingames.online/", "description": "Seventeen quick focus, memory and logic games in one free website. No download, no account.", "inLanguage": "en", "mainEntity": {"@type": "ItemList", "name": "Brain Games", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Daily Quiz"}, {"@type": "ListItem", "position": 2, "name": "Memory Match"}, {"@type": "ListItem", "position": 3, "name": "Quick Math Racer"}, {"@type": "ListItem", "position": 4, "name": "Candy Blocks"}, {"@type": "ListItem", "position": 5, "name": "Spelling Bee"}, {"@type": "ListItem", "position": 6, "name": "Typing Sprint"}, {"@type": "ListItem", "position": 7, "name": "Reaction Rush"}, {"@type": "ListItem", "position": 8, "name": "Tic Tac Toe"}, {"@type": "ListItem", "position": 9, "name": "Snake Classic"}, {"@type": "ListItem", "position": 10, "name": "Colour Trap"}, {"@type": "ListItem", "position": 11, "name": "Ludo vs AI"}, {"@type": "ListItem", "position": 12, "name": "Arrow Out"}, {"@type": "ListItem", "position": 13, "name": "Merge 2048"}, {"@type": "ListItem", "position": 14, "name": "Minesweeper"}, {"@type": "ListItem", "position": 15, "name": "Breakout"}, {"@type": "ListItem", "position": 16, "name": "Simon"}, {"@type": "ListItem", "position": 17, "name": "Whack-a-Mole"}]}}
+{"@context": "https://schema.org", "@type": "WebSite", "name": "The Brain Games", "url": "https://www.thebraingames.online/", "description": "Eighteen quick focus, memory and logic games in one free website. No download, no account.", "inLanguage": "en", "mainEntity": {"@type": "ItemList", "name": "Brain Games", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Daily Quiz"}, {"@type": "ListItem", "position": 2, "name": "Memory Match"}, {"@type": "ListItem", "position": 3, "name": "Quick Math Racer"}, {"@type": "ListItem", "position": 4, "name": "Candy Blocks"}, {"@type": "ListItem", "position": 5, "name": "Spelling Bee"}, {"@type": "ListItem", "position": 6, "name": "Typing Sprint"}, {"@type": "ListItem", "position": 7, "name": "Reaction Rush"}, {"@type": "ListItem", "position": 8, "name": "Tic Tac Toe"}, {"@type": "ListItem", "position": 9, "name": "Snake Classic"}, {"@type": "ListItem", "position": 10, "name": "Colour Trap"}, {"@type": "ListItem", "position": 11, "name": "Ludo vs AI"}, {"@type": "ListItem", "position": 12, "name": "Arrow Out"}, {"@type": "ListItem", "position": 13, "name": "Merge 2048"}, {"@type": "ListItem", "position": 14, "name": "Minesweeper"}, {"@type": "ListItem", "position": 15, "name": "Breakout"}, {"@type": "ListItem", "position": 16, "name": "Simon"}, {"@type": "ListItem", "position": 17, "name": "Whack-a-Mole"}, {"@type": "ListItem", "position": 18, "name": "15 Puzzle"}]}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -443,6 +443,13 @@
   .wk-hole.gold .wk-mole{filter:drop-shadow(0 0 12px rgba(255,215,0,.9))}
   .wk-hole i{position:absolute;top:6px;left:8px;font-style:normal;font-size:11px;font-weight:700;color:rgba(255,255,255,.35);letter-spacing:1px;z-index:2}
   .wk-hole:active{transform:scale(.96)}
+  .p15-wrap{max-width:360px;margin:0 auto}
+  .p15-grid{display:grid;gap:8px;touch-action:none;user-select:none;-webkit-user-select:none}
+  .p15-tile{aspect-ratio:1;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:linear-gradient(160deg,rgba(255,122,69,.34),rgba(255,70,85,.20));color:#fff;font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(19px,6vw,27px);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;transition:transform .12s ease,background .2s ease}
+  .p15-tile.ok{background:linear-gradient(160deg,rgba(46,204,113,.40),rgba(46,204,113,.18));border-color:rgba(46,204,113,.55)}
+  .p15-tile:active{transform:scale(.95)}
+  .p15-blank{aspect-ratio:1;border-radius:12px;background:rgba(0,0,0,.45);border:1px dashed rgba(255,255,255,.14)}
+  .p15-grid.s5 .p15-tile{font-size:clamp(15px,4.6vw,21px);border-radius:9px}
 </style>
 </head>
 <body>
@@ -469,9 +476,9 @@
   <div class="hero">
     <div class="hero-grid">
       <div>
-        <div class="hero-tag"><span class="sl">//</span><span>Seventeen Games · One Page</span><span class="bar" aria-hidden="true"></span></div>
-        <h1>Seventeen quick games.<br /><span class="hl">One website.</span><br /><span class="ol">No downloads.</span></h1>
-        <p class="lead">Seventeen mini games on a single page, each one in its own tile. Tap a tile and the game opens right here — on your phone or your computer. The Daily Quiz below is live in this hero, so try it now.</p>
+        <div class="hero-tag"><span class="sl">//</span><span>Eighteen Games · One Page</span><span class="bar" aria-hidden="true"></span></div>
+        <h1>Eighteen quick games.<br /><span class="hl">One website.</span><br /><span class="ol">No downloads.</span></h1>
+        <p class="lead">Eighteen mini games on a single page, each one in its own tile. Tap a tile and the game opens right here — on your phone or your computer. The Daily Quiz below is live in this hero, so try it now.</p>
         <p class="sub">Play puzzles, logic challenges, and memory activities designed to exercise focus, problem-solving, recall, and mental flexibility</p>
         <div class="hero-cta">
           <a class="btn btn-lime" href="#games">Browse All Games ↓</a>
@@ -482,7 +489,7 @@
           <input id="gameSearch" type="search" placeholder="Search games by name…" aria-label="Search games by name" autocomplete="off" />
         </label>
         <div class="stats">
-          <div class="stat"><b>17</b><small>Games Live</small></div>
+          <div class="stat"><b>18</b><small>Games Live</small></div>
           <div class="stat"><b>1–3 min</b><small>Per Game</small></div>
           <div class="stat"><b>0</b><small>Downloads</small></div>
           <div class="stat"><b>Touch</b><small>First Design</small></div>
@@ -543,6 +550,12 @@
       <h2>From the Blog</h2>
       <p>Gaming news and brain-training reads from The Brain Games — starting with the biggest game launch of the year.</p>
     </div>
+    <a href="/blog/15-puzzle" style="display:block;text-decoration:none;background:var(--glass);border:1px solid var(--brd);border-radius:14px;padding:22px 22px 20px;box-shadow:var(--inset), var(--shadow);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);margin-top:16px">
+      <span style="display:block;font-family:'Oswald',sans-serif;font-weight:700;font-size:13px;letter-spacing:2px;color:var(--red);text-transform:uppercase;margin-bottom:8px">New Game &middot; 14 Dec 2026</span>
+      <span style="display:block;font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(21px,3vw,27px);line-height:1.15;color:var(--ink);text-transform:uppercase;letter-spacing:.4px">15 Puzzle Is Now on The Brain Games: How to Play, Tips &amp; Tricks to Slide Every Tile Home</span>
+      <span style="display:block;margin-top:10px;line-height:1.6;color:var(--body)">The 18th game on the site is here — the sliding-tile classic that stopped America in 1880. How to play, the impossible $1,000 prize, scoring, and five tips that actually work.</span>
+      <span style="display:inline-block;margin-top:14px;font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;letter-spacing:1.2px;text-transform:uppercase;color:#fff">Read more &rarr;</span>
+    </a>
     <a href="/blog/whack-a-mole" style="display:block;text-decoration:none;background:var(--glass);border:1px solid var(--brd);border-radius:14px;padding:22px 22px 20px;box-shadow:var(--inset), var(--shadow);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);margin-top:16px">
       <span style="display:block;font-family:'Oswald',sans-serif;font-weight:700;font-size:13px;letter-spacing:2px;color:var(--red);text-transform:uppercase;margin-bottom:8px">New Game &middot; 13 Dec 2026</span>
       <span style="display:block;font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(21px,3vw,27px);line-height:1.15;color:var(--ink);text-transform:uppercase;letter-spacing:.4px">Whack-a-Mole Is Now on The Brain Games: How to Play, Tips &amp; Tricks to Top the Scoreboard</span>
@@ -605,7 +618,7 @@
     <div class="sec-head">
       <span class="sec-mark">// 03</span>
       <h2>Why Play on The Brain Games</h2>
-      <p>Seventeen quick games made for short breaks and long streaks — free, fast, and built to keep you coming back for one more round.</p>
+      <p>Eighteen quick games made for short breaks and long streaks — free, fast, and built to keep you coming back for one more round.</p>
     </div>
     <div class="steps">
       <div class="step"><div class="num">01</div><div><h3>Free Forever</h3><p>Every game is completely free. No downloads, no installs, no sign-up — just tap and play.</p></div></div>
@@ -617,7 +630,7 @@
 
 <footer>
   <div class="wrap">
-    <span class="foot-brand"><img class="foot-logo" src="assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — seventeen mini games on one website.</span></span>
+    <span class="foot-brand"><img class="foot-logo" src="assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — eighteen mini games on one website.</span></span>
     <span>Every game on this page is fully playable.</span>
     <nav class="foot-links">
       <a href="/privacy-policy">Privacy Policy</a>
@@ -747,7 +760,8 @@ var GAMES = [
   { id:"mines",    name:"Minesweeper",      cat:"classic", color:"var(--red)",    time:"3 min", level:2, desc:"The classic minefield puzzle. Reveal every safe square without touching a mine — read the number clues to work out where the mines are hiding. Three levels, from a 9×9 board up to 14×14." },
   { id:"breakout", name:"Breakout",         cat:"classic", color:"var(--orange)", time:"3 min", level:3, desc:"Atari's 1976 arcade classic, rebuilt for your phone. Bounce the ball off the paddle, smash every brick, and don't let the ball past you. Three levels, faster ball each time." },
   { id:"simon",    name:"Simon",            cat:"brain",   color:"var(--teal)",   time:"2 min", level:3, desc:"The 1978 memory classic, rebuilt for your phone. Watch the coloured pads light up, then repeat the pattern — it grows by one every round. How long can your memory hold?" },
-  { id:"whack",    name:"Whack-a-Mole",      cat:"speed",   color:"var(--green)",  time:"1 min", level:3, desc:"The 1970s arcade classic, rebuilt for your phone. Moles pop up out of nine holes — tap them fast before they duck back down. Sixty seconds, golden moles worth five, and bombs to avoid." }
+  { id:"whack",    name:"Whack-a-Mole",      cat:"speed",   color:"var(--green)",  time:"1 min", level:3, desc:"The 1970s arcade classic, rebuilt for your phone. Moles pop up out of nine holes — tap them fast before they duck back down. Sixty seconds, golden moles worth five, and bombs to avoid." },
+  { id:"puzzle15", name:"15 Puzzle",         cat:"brain",   color:"var(--orange)", time:"3 min", level:3, desc:"The sliding-tile classic that stopped America in 1880, rebuilt for your phone. Slide the numbered tiles into order using the one empty space — 3×3, then the famous 4×4, then a brutal 5×5." }
 ];
 var CATNAMES = { brain:"Brain", words:"Words", speed:"Speed", classic:"Classic" };
 var COVER_ALTS = {
@@ -765,7 +779,8 @@ var COVER_ALTS = {
   arrow:"Colourful arrow tiles tangled in a maze on a dark board", merge:"Number tiles 2, 4, 8 and 16 merging on a dark grid", mines:"Minefield grid with numbered clue tiles, a red flag and a mine on a dark board",
   breakout:"Glowing paddle bouncing a bright ball into rows of colourful red, orange and green bricks on a dark arcade screen",
   simon:"Four glowing coloured pads — green, red, yellow and blue — lit up in a circle on a dark game console",
-  whack:"Cartoon mole popping out of a hole in green grass under a bright arcade light on a dark background"
+  whack:"Cartoon mole popping out of a hole in green grass under a bright arcade light on a dark background",
+  puzzle15:"Red and orange numbered sliding puzzle tiles in a four-by-four frame with one empty slot, on a dark background"
 };
 
 var grid = $("gameGrid");
@@ -823,7 +838,7 @@ var SCORE_FMT = {
   quiz:{ unit:"points" }, memory:{ unit:"moves", lower:true }, math:{ unit:"points" },
   candy:{ unit:"points" }, spell:{ unit:"points" }, typing:{ unit:"wpm" },
   reaction:{ unit:"ms", lower:true }, ttt:{ unit:"wins" }, snake:{ unit:"points" },
-  color:{ unit:"points" }, ludo:{ unit:"wins" }, arrow:{ unit:"points" }, mines:{ unit:"sec", lower:true }, breakout:{ unit:"points" }, simon:{ unit:"rounds" }, whack:{ unit:"points" }
+  color:{ unit:"points" }, ludo:{ unit:"wins" }, arrow:{ unit:"points" }, mines:{ unit:"sec", lower:true }, breakout:{ unit:"points" }, simon:{ unit:"rounds" }, whack:{ unit:"points" }, puzzle15:{ unit:"moves", lower:true }
 };
 function persistBests(){ try { localStorage.setItem(SCORE_KEY, JSON.stringify(bests)); } catch(e){} }
 function saveBest(id, val){
@@ -947,7 +962,7 @@ quizRender();
 
 /* =============== STAGE (modal) =============== */
 var overlay = $("overlay"), stageBody = $("stageBody");
-var snakeKeyH = null; var mergeKeyH = null; var minesKeyH = null; var breakoutKeyH = null; var breakoutKeyUpH = null; var simonKeyH = null; var whackKeyH = null;
+var snakeKeyH = null; var mergeKeyH = null; var minesKeyH = null; var breakoutKeyH = null; var breakoutKeyUpH = null; var simonKeyH = null; var whackKeyH = null; var puzzleKeyH = null;
 function openGame(id){
   if(id === "quiz"){ window.scrollTo({top:0, behavior:"smooth"}); return; }
   var g = null; GAMES.forEach(function(x){ if(x.id===id) g = x; });
@@ -959,11 +974,11 @@ function openGame(id){
   overlay.classList.add("open");
   document.body.style.overflow = "hidden";
   ({ memory:initMemory, math:initMath, candy:initCandy, spell:initSpell, typing:initTyping,
-     reaction:initReaction, ttt:initTTT, snake:initSnake, guess:initGuess, color:initColor, ludo:initLudo, arrow:initArrow, merge:initMerge, mines:initMines, breakout:initBreakout, simon:initSimon, whack:initWhack })[id]();
+     reaction:initReaction, ttt:initTTT, snake:initSnake, guess:initGuess, color:initColor, ludo:initLudo, arrow:initArrow, merge:initMerge, mines:initMines, breakout:initBreakout, simon:initSimon, whack:initWhack, puzzle15:initPuzzle15 })[id]();
 }
 function closeGame(){
   clearTimers();
-  if(snakeKeyH){ document.removeEventListener("keydown", snakeKeyH); snakeKeyH = null; } if(mergeKeyH){ document.removeEventListener("keydown", mergeKeyH); mergeKeyH = null; } if(minesKeyH){ document.removeEventListener("keydown", minesKeyH); minesKeyH = null; } if(breakoutKeyH){ document.removeEventListener("keydown", breakoutKeyH); breakoutKeyH = null; } if(breakoutKeyUpH){ document.removeEventListener("keyup", breakoutKeyUpH); breakoutKeyUpH = null; } if(simonKeyH){ document.removeEventListener("keydown", simonKeyH); simonKeyH = null; } if(whackKeyH){ document.removeEventListener("keydown", whackKeyH); whackKeyH = null; }
+  if(snakeKeyH){ document.removeEventListener("keydown", snakeKeyH); snakeKeyH = null; } if(mergeKeyH){ document.removeEventListener("keydown", mergeKeyH); mergeKeyH = null; } if(minesKeyH){ document.removeEventListener("keydown", minesKeyH); minesKeyH = null; } if(breakoutKeyH){ document.removeEventListener("keydown", breakoutKeyH); breakoutKeyH = null; } if(breakoutKeyUpH){ document.removeEventListener("keyup", breakoutKeyUpH); breakoutKeyUpH = null; } if(simonKeyH){ document.removeEventListener("keydown", simonKeyH); simonKeyH = null; } if(whackKeyH){ document.removeEventListener("keydown", whackKeyH); whackKeyH = null; } if(puzzleKeyH){ document.removeEventListener("keydown", puzzleKeyH); puzzleKeyH = null; }
   overlay.classList.remove("open");
   document.body.style.overflow = "";
   stageBody.innerHTML = "";
@@ -2979,6 +2994,156 @@ function initWhack(){
   $("wkStart").addEventListener("click", function(){ fb("tap"); startRound(); });
   $("wkNew").addEventListener("click", function(){ fb("tap"); newGame(); });
   newGame();
+}
+
+/* =============== 18. 15 PUZZLE =============== */
+function initPuzzle15(){
+  var SIZES = [3, 4, 5];          /* board width per level */
+  var SHUFFLES = [50, 110, 170];  /* random legal slides used to scramble */
+  var level = 1, size = 3, board = [], blank = 8;
+  var moves = 0, seconds = 0, started = false, solved = false, history = [];
+  var best = 0; try { best = (typeof bests !== "undefined" && bests["puzzle15"]) || 0; } catch(e){ best = 0; }
+  if(puzzleKeyH){ document.removeEventListener("keydown", puzzleKeyH); puzzleKeyH = null; }
+  stageBody.innerHTML = hud(['Level: <b id="p15Level">1</b>', 'Moves: <b id="p15Moves">0</b>', 'Time: <b id="p15Time">0s</b>', 'Best: <b id="p15Best">' + (best ? best + ' moves' : '—') + '</b>']) +
+    '<div class="p15-wrap"><div class="p15-grid" id="p15Grid"></div></div>' +
+    '<p class="msg center" id="p15Msg">Slide the tiles into order — 1, 2, 3 across each row — using the one empty space. Tap a tile next to the gap, or swipe. Tiles that turn green are home.</p>' +
+    '<div class="bo-btns"><button class="bo-btn" id="p15Next" type="button" hidden>Next Level</button>' +
+    '<button class="bo-btn ghost" id="p15Undo" type="button">Undo</button>' +
+    '<button class="bo-btn ghost" id="p15New" type="button">Shuffle</button></div>';
+  var gridEl = $("p15Grid");
+  function neighbours(i){
+    var r = Math.floor(i / size), c = i % size, out = [];
+    if(r > 0) out.push(i - size);
+    if(r < size - 1) out.push(i + size);
+    if(c > 0) out.push(i - 1);
+    if(c < size - 1) out.push(i + 1);
+    return out;
+  }
+  function isSolved(){
+    for(var i = 0; i < board.length - 1; i++) if(board[i] !== i + 1) return false;
+    return board[board.length - 1] === 0;
+  }
+  function render(){
+    gridEl.className = "p15-grid" + (size === 5 ? " s5" : "");
+    gridEl.style.gridTemplateColumns = "repeat(" + size + ",1fr)";
+    var h = "";
+    for(var i = 0; i < board.length; i++){
+      if(board[i] === 0){ h += '<span class="p15-blank" aria-hidden="true"></span>'; }
+      else {
+        h += '<button class="p15-tile' + (board[i] === i + 1 ? " ok" : "") + '" type="button" data-i="' + i +
+          '" aria-label="Tile ' + board[i] + '">' + board[i] + '</button>';
+      }
+    }
+    gridEl.innerHTML = h;
+    var tiles = gridEl.querySelectorAll(".p15-tile");
+    for(var t = 0; t < tiles.length; t++){
+      (function(el){ el.addEventListener("click", function(){ slideTo(parseInt(el.getAttribute("data-i"), 10)); }); })(tiles[t]);
+    }
+    $("p15Moves").textContent = String(moves);
+    $("p15Level").textContent = String(level);
+    $("p15Time").textContent = seconds + "s";
+  }
+  function startTimer(){
+    if(started) return;
+    started = true;
+    every(function(){ if(!solved){ seconds++; var el = $("p15Time"); if(el) el.textContent = seconds + "s"; } }, 1000);
+  }
+  function doSlide(i){ /* slide tile at i into the blank; assumes adjacent */
+    board[blank] = board[i]; board[i] = 0; blank = i;
+  }
+  function slideTo(i){
+    if(solved || i === blank) return;
+    var br = Math.floor(blank / size), bc = blank % size;
+    var r = Math.floor(i / size), c = i % size;
+    if(r !== br && c !== bc){ fb("tap"); return; }
+    startTimer();
+    history.push({ board: board.slice(), blank: blank, moves: moves });
+    if(history.length > 300) history.shift();
+    var step = (r === br) ? (c < bc ? -1 : 1) : (r < br ? -size : size);
+    var cur = blank;
+    while(cur !== i){ var nxt = cur + step; doSlide(nxt); moves++; cur = nxt; }
+    fb("tap");
+    render();
+    if(isSolved()) onSolved();
+  }
+  function slideDir(dr, dc){ /* move the tile that sits at blank+(dr,dc) into the gap */
+    var br = Math.floor(blank / size), bc = blank % size;
+    var r = br + dr, c = bc + dc;
+    if(r < 0 || r >= size || c < 0 || c >= size) return;
+    slideTo(r * size + c);
+  }
+  function onSolved(){
+    solved = true;
+    saveBest("puzzle15", moves);
+    saveLevel("puzzle15", level);
+    if(!best || moves < best) best = moves;
+    $("p15Best").textContent = best + " moves";
+    fb("win");
+    var next = $("p15Next");
+    if(level < 3){
+      next.hidden = false;
+      next.textContent = "Next Level (" + SIZES[level] + "×" + SIZES[level] + ")";
+      $("p15Msg").innerHTML = "Solved in <b>" + moves + " moves</b> and <b>" + seconds + "s</b>! Level " + (level + 1) + " is a " + SIZES[level] + "×" + SIZES[level] + " board — tap Next Level when you are ready.";
+    } else {
+      next.hidden = false;
+      next.textContent = "Play Again";
+      $("p15Msg").innerHTML = "Champion! You solved the 5×5 board in <b>" + moves + " moves</b> and <b>" + seconds + "s</b>. Tap Play Again to start over from Level 1.";
+    }
+  }
+  function newBoard(lvl){
+    level = lvl; size = SIZES[level - 1];
+    board = [];
+    for(var i = 1; i < size * size; i++) board.push(i);
+    board.push(0);
+    blank = size * size - 1;
+    var prev = -1;
+    for(var s = 0; s < SHUFFLES[level - 1]; s++){
+      var opts = neighbours(blank).filter(function(x){ return x !== prev; });
+      var pick = opts[Math.floor(Math.random() * opts.length)];
+      prev = blank;
+      doSlide(pick);
+    }
+    if(isSolved()){ doSlide(neighbours(blank)[0]); }
+    moves = 0; seconds = 0; started = false; solved = false; history = [];
+    clearTimers();
+    $("p15Next").hidden = true;
+    $("p15Msg").textContent = "Level " + level + ": " + size + "×" + size + " board. Slide the tiles into order — 1, 2, 3 across each row — using the one empty space. Green tiles are home.";
+    render();
+  }
+  puzzleKeyH = function(e){
+    if(!overlay.classList.contains("open")) return;
+    var k = e.key;
+    if(k === "ArrowUp" || k === "w" || k === "W"){ e.preventDefault(); slideDir(1, 0); }
+    else if(k === "ArrowDown" || k === "s" || k === "S"){ e.preventDefault(); slideDir(-1, 0); }
+    else if(k === "ArrowLeft" || k === "a" || k === "A"){ e.preventDefault(); slideDir(0, 1); }
+    else if(k === "ArrowRight" || k === "d" || k === "D"){ e.preventDefault(); slideDir(0, -1); }
+    else if(k === "u" || k === "U"){ undo(); }
+  };
+  document.addEventListener("keydown", puzzleKeyH);
+  function undo(){
+    if(solved || !history.length){ fb("tap"); return; }
+    var h = history.pop();
+    board = h.board; blank = h.blank; moves = h.moves;
+    fb("tap"); render();
+  }
+  var tx = 0, ty = 0;
+  gridEl.addEventListener("touchstart", function(e){
+    var t = e.changedTouches[0]; tx = t.clientX; ty = t.clientY;
+  }, { passive: true });
+  gridEl.addEventListener("touchend", function(e){
+    var t = e.changedTouches[0];
+    var dx = t.clientX - tx, dy = t.clientY - ty;
+    if(Math.max(Math.abs(dx), Math.abs(dy)) < 24) return; /* a tap, not a swipe */
+    if(Math.abs(dx) > Math.abs(dy)) slideDir(0, dx > 0 ? -1 : 1);
+    else slideDir(dy > 0 ? -1 : 1, 0);
+  }, { passive: true });
+  $("p15Undo").addEventListener("click", undo);
+  $("p15New").addEventListener("click", function(){ fb("tap"); newBoard(level); });
+  $("p15Next").addEventListener("click", function(){
+    fb("level");
+    newBoard(level < 3 ? level + 1 : 1);
+  });
+  newBoard(1);
 }
 
 </script>
