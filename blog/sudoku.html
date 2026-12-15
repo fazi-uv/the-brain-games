@@ -92,6 +92,7 @@
   .foot-links a{color:var(--body);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.8px;text-transform:uppercase}
   .foot-links a:hover{color:#fff}
   @media (max-width:640px){ .topnav a{padding:10px 8px;font-size:13px} .page{padding:26px 20px 30px} .facts td:first-child{white-space:normal} }
+.foot-games{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;width:100%;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}.foot-games>span{font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#fff;font-size:12px}.foot-games a{color:var(--body);text-decoration:none;font-weight:600}.foot-games a:hover{color:#fff;text-decoration:underline}.related{margin-top:34px}.related ul{margin:10px 0 0;padding-left:20px;line-height:1.9}.sources a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -126,7 +127,7 @@
 <h2>What is Sudoku?</h2>
 <p>Sudoku looks Japanese, and its name is — but the puzzle itself was born in America. The modern game was created by Howard Garns, a retired architect from Indiana, and first published in May 1979 in <em>Dell Pencil Puzzles and Word Games</em> under the name <strong>Number Place</strong>. Dell did not credit its puzzle setters, so Garns's authorship was only worked out years later, when editors noticed his name appeared in every issue that carried Number Place and in none that did not. In 1984 the Japanese publisher Nikoli spotted the puzzle in an American magazine and introduced it to Japanese readers; its president, Maki Kaji, gave it the name <em>Sūji wa dokushin ni kagiru</em> — roughly, "the digits must remain single" — soon shortened to <strong>Sudoku</strong>. The worldwide boom came two decades later: Wayne Gould, a retired Hong Kong judge from New Zealand, found a Sudoku book in a Tokyo bookshop in 1997, spent six years writing a program that could generate graded puzzles, and persuaded <em>The Times</em> of London to print them — its first Sudoku appeared on 12 November 2004, and within a year the puzzle was in newspapers on every continent. Our version follows the classic rules exactly: a 9×9 grid, some digits given as clues, and one correct solution for every puzzle we deal.</p>
 <h2>How to play</h2>
-<p>Open Sudoku from the games grid on <a href="https://www.thebraingames.online/#games">the homepage</a>. White digits are the given clues and cannot be changed. Tap any empty cell — its row, column and box light up to help you — then tap a number on the pad below:</p>
+<p>Open Sudoku from the games grid on <a href="/#play-sudoku">the homepage</a>. White digits are the given clues and cannot be changed. Tap any empty cell — its row, column and box light up to help you — then tap a number on the pad below:</p>
 <table class="facts">
 <tr><th>Control</th><th>What it does</th></tr>
 <tr><td>Tap a cell, then a number</td><td>Places that digit in the cell; a wrong digit turns red and counts as a mistake</td></tr>
@@ -152,8 +153,9 @@
 <p><strong>What are the three levels?</strong><br />Easy gives you 42 clues, Medium 34, and Hard just 28. Solve one level to unlock the next.</p>
 <p><strong>What happens if I place a wrong digit?</strong><br />It turns red and adds one to your mistake count. Erase it or replace it — there is no limit that ends the game.</p>
 <p><strong>Who invented Sudoku?</strong><br />Howard Garns, a retired architect from Indiana, whose puzzle appeared as Number Place in a Dell magazine in May 1979. Maki Kaji of Nikoli gave it the name Sudoku in Japan in 1984, and Wayne Gould's generator took it to <em>The Times</em> in 2004.</p>
-<p><a class="btn" href="https://www.thebraingames.online/#games">Play Sudoku now — free, no download</a></p>
-<p class="sources">Sources: the history of Sudoku — Howard Garns and Number Place in Dell Pencil Puzzles and Word Games in May 1979, Nikoli and Maki Kaji naming the puzzle in 1984 from Sūji wa dokushin ni kagiru, Wayne Gould finding a Sudoku book in Tokyo in 1997, spending six years on a generator, and The Times of London printing its first Sudoku on 12 November 2004 — was checked against published histories of the puzzle. The rules, levels and scoring above follow our version's play. The Brain Games version was built in-house for this site.</p></article>
+<p><a class="btn" href="/#play-sudoku">Play Sudoku now — free, no download</a></p>
+<section class="related" aria-label="Related games and articles"><h2>Keep playing &amp; reading</h2><ul><li><a href="/blog/15-puzzle">15 Puzzle: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/merge-2048">Merge 2048: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/minesweeper">Minesweeper: How to Play, Tips &amp; Tricks</a></li><li>Play <a href="/#play-puzzle15">15 Puzzle</a> free on The Brain Games</li><li>Play <a href="/#play-merge">Merge 2048</a> free on The Brain Games</li><li>Play <a href="/#play-memory">Memory Match</a> free on The Brain Games</li></ul></section>
+    <p class="sources">Sources: the history of Sudoku — Howard Garns and Number Place in Dell Pencil Puzzles and Word Games in May 1979, <a href="https://www.nikoli.co.jp/ja/" target="_blank" rel="noopener">Nikoli</a> and Maki Kaji naming the puzzle in 1984 from Sūji wa dokushin ni kagiru, Wayne Gould finding a Sudoku book in Tokyo in 1997, spending six years on a generator, and The Times of London printing its first Sudoku on 12 November 2004 — was checked against published histories of the puzzle. The rules, levels and scoring above follow our version's play. The Brain Games version was built in-house for this site.</p></article>
 </main>
 
 <footer>
@@ -161,11 +163,13 @@
     <span class="foot-brand"><img class="foot-logo" src="../assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — nineteen mini games on one website.</span></span>
     <nav class="foot-links">
       <a href="/">Home</a>
+      <a href="/#blog">Blog</a>
       <a href="/privacy-policy">Privacy Policy</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
     </nav>
   </div>
+  <div class="wrap"><nav class="foot-games" aria-label="All games"><span>All Games</span><a href="/#play-quiz">Daily Quiz</a><a href="/#play-memory">Memory Match</a><a href="/#play-math">Quick Math Racer</a><a href="/#play-candy">Candy Blocks</a><a href="/#play-spell">Spelling Bee</a><a href="/#play-typing">Typing Sprint</a><a href="/#play-reaction">Reaction Rush</a><a href="/#play-ttt">Tic Tac Toe</a><a href="/#play-snake">Snake Classic</a><a href="/#play-color">Colour Trap</a><a href="/#play-ludo">Ludo vs AI</a><a href="/#play-arrow">Arrow Out</a><a href="/#play-merge">Merge 2048</a><a href="/#play-mines">Minesweeper</a><a href="/#play-breakout">Breakout</a><a href="/#play-simon">Simon</a><a href="/#play-whack">Whack-a-Mole</a><a href="/#play-puzzle15">15 Puzzle</a><a href="/#play-sudoku">Sudoku</a></nav></div>
 </footer>
 </body>
 </html>

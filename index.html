@@ -467,13 +467,14 @@
   .su-num:active{transform:scale(.94);background:rgba(255,70,85,.4)}
   .su-num.done{opacity:.28}
   .bo-btn.on{background:var(--red);border-color:rgba(255,70,85,.7)}
+.foot-games{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;width:100%;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}.foot-games>span{font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#fff;font-size:12px}.foot-games a{color:var(--body);text-decoration:none;font-weight:600}.foot-games a:hover{color:#fff;text-decoration:underline}.related{margin-top:34px}.related ul{margin:10px 0 0;padding-left:20px;line-height:1.9}.sources a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
 
 <header class="topbar">
   <div class="wrap topbar-in">
-    <a class="logo" href="#">
+    <a class="logo" href="/">
       <img class="logo-mark" src="assets/logo.png" alt="The Brain Games logo" width="40" height="40" />
       The Brain <em>Games</em>
     </a>
@@ -648,6 +649,7 @@
       <div class="step"><div class="num">02</div><div><h3>Made for Your Phone</h3><p>Every game is built touch-first and runs instantly in your browser, on any phone or computer.</p></div></div>
       <div class="step"><div class="num">03</div><div><h3>Levels, Scores &amp; Streaks</h3><p>Climb levels in every game, beat your own best scores, and keep your progress saved on your device.</p></div></div>
     </div>
+    <p style="margin-top:18px;line-height:1.6;color:var(--body)">Want the research behind keeping your mind active? Read the U.S. National Institute on Aging on <a href="https://www.nia.nih.gov/news/lifelong-exercise-promotes-brain-health-older-adults" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline;text-underline-offset:2px">lifelong exercise and brain health in older adults</a>.</p>
   </section>
 </main>
 
@@ -656,11 +658,13 @@
     <span class="foot-brand"><img class="foot-logo" src="assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — nineteen mini games on one website.</span></span>
     <span>Every game on this page is fully playable.</span>
     <nav class="foot-links">
+      <a href="/#blog">Blog</a>
       <a href="/privacy-policy">Privacy Policy</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
     </nav>
   </div>
+  <div class="wrap"><nav class="foot-games" aria-label="All games"><span>All Games</span><a href="/#play-quiz">Daily Quiz</a><a href="/#play-memory">Memory Match</a><a href="/#play-math">Quick Math Racer</a><a href="/#play-candy">Candy Blocks</a><a href="/#play-spell">Spelling Bee</a><a href="/#play-typing">Typing Sprint</a><a href="/#play-reaction">Reaction Rush</a><a href="/#play-ttt">Tic Tac Toe</a><a href="/#play-snake">Snake Classic</a><a href="/#play-color">Colour Trap</a><a href="/#play-ludo">Ludo vs AI</a><a href="/#play-arrow">Arrow Out</a><a href="/#play-merge">Merge 2048</a><a href="/#play-mines">Minesweeper</a><a href="/#play-breakout">Breakout</a><a href="/#play-simon">Simon</a><a href="/#play-whack">Whack-a-Mole</a><a href="/#play-puzzle15">15 Puzzle</a><a href="/#play-sudoku">Sudoku</a></nav></div>
 </footer>
 
 <!-- GAME STAGE -->
@@ -3406,6 +3410,11 @@ function initSudoku(){
   newPuzzle(1);
 }
 
+
+/* SEO deep links: /#play-<game-id> opens that game directly */
+function openFromHash(){ var m = location.hash.match(/^#play-([a-z0-9]+)$/); if(m) openGame(m[1]); }
+window.addEventListener("hashchange", openFromHash);
+openFromHash();
 </script>
 </body>
 </html>

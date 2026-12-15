@@ -92,6 +92,7 @@
   .foot-links a{color:var(--body);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.8px;text-transform:uppercase}
   .foot-links a:hover{color:#fff}
   @media (max-width:640px){ .topnav a{padding:10px 8px;font-size:13px} .page{padding:26px 20px 30px} .facts td:first-child{white-space:normal} }
+.foot-games{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;width:100%;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}.foot-games>span{font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#fff;font-size:12px}.foot-games a{color:var(--body);text-decoration:none;font-weight:600}.foot-games a:hover{color:#fff;text-decoration:underline}.related{margin-top:34px}.related ul{margin:10px 0 0;padding-left:20px;line-height:1.9}.sources a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -138,9 +139,9 @@
 <p>It joins twelve games already on the site, from Snake Classic and Ludo vs AI to Memory Match and Reaction Rush. Like all of them, Merge 2048 is free, runs in your browser, and needs nothing to install — tap a tile on the homepage and you are playing.</p>
 <h2>What is Merge 2048?</h2>
 <p>Merge 2048 is a sliding-tile number puzzle played on a 4×4 grid. You start with two tiles — a 2 and a 4, or two 2s. Every slide moves every tile on the board as far as it can go in that direction. When two tiles with the same number touch, they merge into one tile worth double: two 2s become a 4, two 4s become an 8, two 8s become a 16 — and so on up to 2048.</p>
-<p>After every move, a new tile (a 2, or sometimes a 4) appears in a random empty square. The game ends in one of two ways: you win the moment a 2048 tile appears, or you lose when the board is full and no merges are possible. The original 2048 was created by Gabriele Cirulli in 2014 and became one of the most-played puzzle games on the web; our version keeps the same rules with the site's black-and-red look and a best-score tracker.</p>
+<p>After every move, a new tile (a 2, or sometimes a 4) appears in a random empty square. The game ends in one of two ways: you win the moment a 2048 tile appears, or you lose when the board is full and no merges are possible. The original 2048 was created by <a href="https://play2048.co/about" target="_blank" rel="noopener">Gabriele Cirulli</a> in 2014 and became one of the most-played puzzle games on the web; our version keeps the same rules with the site's black-and-red look and a best-score tracker.</p>
 <h2>How to play</h2>
-<p>Open Merge 2048 from the games grid on <a href="https://www.thebraingames.online/#games">the homepage</a>. The controls work the same on phone and computer:</p>
+<p>Open Merge 2048 from the games grid on <a href="/#play-merge">the homepage</a>. The controls work the same on phone and computer:</p>
 <table class="facts">
 <tr><th>Control</th><th>What it does</th></tr>
 <tr><td>Swipe on the board</td><td>Slides all tiles up, down, left or right</td></tr>
@@ -163,20 +164,23 @@
 <p><strong>Can I play on my phone?</strong><br />Yes. Swipe anywhere on the board to slide, or use the four arrow buttons under it. The board is sized for touch.</p>
 <p><strong>Does it save my best score?</strong><br />Yes — your best score is saved on your device and shown at the top of the game and on the site's scores board.</p>
 <p><strong>What is the highest tile possible?</strong><br />The target is 2048, but the board allows higher merges — 4096 and beyond — if you keep playing after winning.</p>
-<p><a class="btn" href="https://www.thebraingames.online/#games">Play Merge 2048 now — free, no download</a></p>
-<p class="sources">Sources: the history of 2048 — created by Gabriele Cirulli and released 9 March 2014, conceptually similar to Threes — was checked against Wikipedia's "2048 (video game)" article; the rules and scoring above follow the standard play. The Brain Games version was built in-house for this site.</p></article>
+<p><a class="btn" href="/#play-merge">Play Merge 2048 now — free, no download</a></p>
+<section class="related" aria-label="Related games and articles"><h2>Keep playing &amp; reading</h2><ul><li><a href="/blog/sudoku">Sudoku: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/15-puzzle">15 Puzzle: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/minesweeper">Minesweeper: How to Play, Tips &amp; Tricks</a></li><li>Play <a href="/#play-math">Quick Math Racer</a> free on The Brain Games</li><li>Play <a href="/#play-candy">Candy Blocks</a> free on The Brain Games</li><li>Play <a href="/#play-puzzle15">15 Puzzle</a> free on The Brain Games</li></ul></section>
+    <p class="sources">Sources: the history of 2048 — created by Gabriele Cirulli and released 9 March 2014, conceptually similar to Threes — was checked against <a href="https://en.wikipedia.org/wiki/2048_(video_game)" target="_blank" rel="noopener">Wikipedia's "2048 (video game)" article</a>; the rules and scoring above follow the standard play. The Brain Games version was built in-house for this site.</p></article>
 </main>
 
 <footer>
   <div class="wrap">
-    <span class="foot-brand"><img class="foot-logo" src="../assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — thirteen mini games on one website.</span></span>
+    <span class="foot-brand"><img class="foot-logo" src="../assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — nineteen mini games on one website.</span></span>
     <nav class="foot-links">
       <a href="/">Home</a>
+      <a href="/#blog">Blog</a>
       <a href="/privacy-policy">Privacy Policy</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
     </nav>
   </div>
+  <div class="wrap"><nav class="foot-games" aria-label="All games"><span>All Games</span><a href="/#play-quiz">Daily Quiz</a><a href="/#play-memory">Memory Match</a><a href="/#play-math">Quick Math Racer</a><a href="/#play-candy">Candy Blocks</a><a href="/#play-spell">Spelling Bee</a><a href="/#play-typing">Typing Sprint</a><a href="/#play-reaction">Reaction Rush</a><a href="/#play-ttt">Tic Tac Toe</a><a href="/#play-snake">Snake Classic</a><a href="/#play-color">Colour Trap</a><a href="/#play-ludo">Ludo vs AI</a><a href="/#play-arrow">Arrow Out</a><a href="/#play-merge">Merge 2048</a><a href="/#play-mines">Minesweeper</a><a href="/#play-breakout">Breakout</a><a href="/#play-simon">Simon</a><a href="/#play-whack">Whack-a-Mole</a><a href="/#play-puzzle15">15 Puzzle</a><a href="/#play-sudoku">Sudoku</a></nav></div>
 </footer>
 </body>
 </html>

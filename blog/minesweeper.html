@@ -92,6 +92,7 @@
   .foot-links a{color:var(--body);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.8px;text-transform:uppercase}
   .foot-links a:hover{color:#fff}
   @media (max-width:640px){ .topnav a{padding:10px 8px;font-size:13px} .page{padding:26px 20px 30px} .facts td:first-child{white-space:normal} }
+.foot-games{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;width:100%;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}.foot-games>span{font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#fff;font-size:12px}.foot-games a{color:var(--body);text-decoration:none;font-weight:600}.foot-games a:hover{color:#fff;text-decoration:underline}.related{margin-top:34px}.related ul{margin:10px 0 0;padding-left:20px;line-height:1.9}.sources a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -144,7 +145,7 @@
 <p>Minesweeper is a logic puzzle played on a grid of hidden squares. Some squares hide mines; the rest are safe. Tap a square to reveal it. If it is safe, it shows a number — the count of mines touching that square, including diagonally. If it is empty, the game opens up a whole patch of safe squares at once. Your job is to reveal every safe square without ever tapping a mine.</p>
 <p>The game most people remember came from Microsoft. Curt Johnson first wrote it for IBM's OS/2 in 1989, his colleague Robert Donner ported it to Windows, and it was first released on 8 October 1990 as part of the Microsoft Entertainment Pack 1. Two years later it shipped with Windows 3.1, replacing Reversi, and it stayed in Windows all the way through Windows 7 — which is how a whole generation learned to fear the little grey squares. The classic Windows version settled on three board sizes that are still the standard today: Beginner at 9×9 with 10 mines, Intermediate at 16×16 with 40 mines, and Expert at 16×30 with 99 mines. Our version keeps the same rules with three levels of its own, a best-time tracker, and a look that matches the site.</p>
 <h2>How to play</h2>
-<p>Open Minesweeper from the games grid on <a href="https://www.thebraingames.online/#games">the homepage</a>. The controls work the same on phone and computer:</p>
+<p>Open Minesweeper from the games grid on <a href="/#play-mines">the homepage</a>. The controls work the same on phone and computer:</p>
 <table class="facts">
 <tr><th>Control</th><th>What it does</th></tr>
 <tr><td>Tap a square</td><td>Reveals it — a number, an empty patch, or a mine</td></tr>
@@ -169,20 +170,23 @@
 <p><strong>How do I flag mines on my phone?</strong><br />Tap the "Flag mode" button above the board, then tap squares to flag them. Tap the button again to switch back to revealing. On a computer, right-click any square to flag it.</p>
 <p><strong>What happens when I clear a level?</strong><br />You win the level, your clear time is saved as your best if it beats it, and a Next Level button appears to take you to a bigger, harder board.</p>
 <p><strong>Does it save my best time?</strong><br />Yes — your fastest clear time is saved on your device and shown at the top of the game and on the site's scores board.</p>
-<p><a class="btn" href="https://www.thebraingames.online/#games">Play Minesweeper now — free, no download</a></p>
-<p class="sources">Sources: the history of Minesweeper — created by Curt Johnson for OS/2 in 1989, ported to Windows by Robert Donner, first released 8 October 1990 in Microsoft Entertainment Pack 1, included with Windows 3.1 in 1992, and the standard Beginner / Intermediate / Expert board sizes — was checked against Wikipedia's "Microsoft Minesweeper" article and How-To Geek's "30 Years of Minesweeper". The Brain Games version was built in-house for this site.</p></article>
+<p><a class="btn" href="/#play-mines">Play Minesweeper now — free, no download</a></p>
+<section class="related" aria-label="Related games and articles"><h2>Keep playing &amp; reading</h2><ul><li><a href="/blog/sudoku">Sudoku: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/merge-2048">Merge 2048: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/breakout">Breakout: How to Play, Tips &amp; Tricks</a></li><li>Play <a href="/#play-sudoku">Sudoku</a> free on The Brain Games</li><li>Play <a href="/#play-merge">Merge 2048</a> free on The Brain Games</li><li>Play <a href="/#play-puzzle15">15 Puzzle</a> free on The Brain Games</li></ul></section>
+    <p class="sources">Sources: the history of Minesweeper — created by Curt Johnson for OS/2 in 1989, ported to Windows by Robert Donner, first released 8 October 1990 in Microsoft Entertainment Pack 1, included with Windows 3.1 in 1992, and the standard Beginner / Intermediate / Expert board sizes — was checked against <a href="https://en.wikipedia.org/wiki/Microsoft_Minesweeper" target="_blank" rel="noopener">Wikipedia's "Microsoft Minesweeper" article</a> and How-To Geek's "30 Years of Minesweeper". The Brain Games version was built in-house for this site.</p></article>
 </main>
 
 <footer>
   <div class="wrap">
-    <span class="foot-brand"><img class="foot-logo" src="../assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — fourteen mini games on one website.</span></span>
+    <span class="foot-brand"><img class="foot-logo" src="../assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — nineteen mini games on one website.</span></span>
     <nav class="foot-links">
       <a href="/">Home</a>
+      <a href="/#blog">Blog</a>
       <a href="/privacy-policy">Privacy Policy</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
     </nav>
   </div>
+  <div class="wrap"><nav class="foot-games" aria-label="All games"><span>All Games</span><a href="/#play-quiz">Daily Quiz</a><a href="/#play-memory">Memory Match</a><a href="/#play-math">Quick Math Racer</a><a href="/#play-candy">Candy Blocks</a><a href="/#play-spell">Spelling Bee</a><a href="/#play-typing">Typing Sprint</a><a href="/#play-reaction">Reaction Rush</a><a href="/#play-ttt">Tic Tac Toe</a><a href="/#play-snake">Snake Classic</a><a href="/#play-color">Colour Trap</a><a href="/#play-ludo">Ludo vs AI</a><a href="/#play-arrow">Arrow Out</a><a href="/#play-merge">Merge 2048</a><a href="/#play-mines">Minesweeper</a><a href="/#play-breakout">Breakout</a><a href="/#play-simon">Simon</a><a href="/#play-whack">Whack-a-Mole</a><a href="/#play-puzzle15">15 Puzzle</a><a href="/#play-sudoku">Sudoku</a></nav></div>
 </footer>
 </body>
 </html>

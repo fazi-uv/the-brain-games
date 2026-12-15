@@ -92,6 +92,7 @@
   .foot-links a{color:var(--body);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.8px;text-transform:uppercase}
   .foot-links a:hover{color:#fff}
   @media (max-width:640px){ .topnav a{padding:10px 8px;font-size:13px} .page{padding:26px 20px 30px} .facts td:first-child{white-space:normal} }
+.foot-games{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;width:100%;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}.foot-games>span{font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#fff;font-size:12px}.foot-games a{color:var(--body);text-decoration:none;font-weight:600}.foot-games a:hover{color:#fff;text-decoration:underline}.related{margin-top:34px}.related ul{margin:10px 0 0;padding-left:20px;line-height:1.9}.sources a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -126,7 +127,7 @@
 <h2>What is the 15 Puzzle?</h2>
 <p>The 15 Puzzle — also called the Gem Puzzle, Boss Puzzle, Game of Fifteen or Mystic Square — is a sliding puzzle in a 4×4 frame: fifteen square tiles numbered 1 to 15, with one position left empty. You slide a tile into the empty space, one move at a time, until the numbers read in order from left to right, top to bottom, with the gap in the bottom-right corner. It was invented by Noyes Palmer Chapman, a postmaster in Canastota, New York, who is said to have shown friends a precursor puzzle as early as 1874. By December 1879 the improved puzzle was being made and sold in Hartford, Connecticut, and in Boston, and in 1880 it became a full-blown craze across the United States. Chapman applied for a patent on 21 February 1880 and was turned down. For years the puzzle was credited to Sam Loyd, America's most famous puzzle-maker, who claimed from 1891 until his death in 1911 that he had invented it — modern research shows he had no part in the invention or the original craze. What Loyd did contribute was its most famous challenge: a $1,000 prize for anyone who could solve the board with only tiles 14 and 15 swapped. Nobody ever collected, because that position is mathematically impossible — in 1879, mathematicians William Woolsey Johnson and William Story had already proved that exactly half of all tile arrangements can never be solved, no matter how long you slide. Our version is kinder: every shuffle is made by sliding tiles from the solved board, so every game we deal you is guaranteed solvable. You start on a gentle 3×3 board, graduate to the classic 4×4, and finish on a brutal 5×5.</p>
 <h2>How to play</h2>
-<p>Open 15 Puzzle from the games grid on <a href="https://www.thebraingames.online/#games">the homepage</a>. The board starts scrambled. Slide tiles into the empty space until the numbers run in order — tiles that turn <strong>green</strong> are already home:</p>
+<p>Open 15 Puzzle from the games grid on <a href="/#play-puzzle15">the homepage</a>. The board starts scrambled. Slide tiles into the empty space until the numbers run in order — tiles that turn <strong>green</strong> are already home:</p>
 <table class="facts">
 <tr><th>Control</th><th>What it does</th></tr>
 <tr><td>Tap a tile</td><td>Slides it into the gap — tap a tile further along the same row or column and the whole line slides at once</td></tr>
@@ -151,20 +152,23 @@
 <p><strong>What are the three levels?</strong><br />Level 1 is a 3×3 board (8 tiles), level 2 is the classic 4×4 (15 tiles), and level 3 is a 5×5 board (24 tiles). Solve one to unlock the next.</p>
 <p><strong>How is my result measured?</strong><br />By moves and time. The clock starts on your first slide, and your fewest-moves solve is saved on your device as your best.</p>
 <p><strong>Who invented the 15 Puzzle?</strong><br />Noyes Palmer Chapman, a postmaster in Canastota, New York. Sam Loyd later claimed the invention, but research shows he had no part in it — his fame came from the impossible $1,000 prize for swapping tiles 14 and 15.</p>
-<p><a class="btn" href="https://www.thebraingames.online/#games">Play 15 Puzzle now — free, no download</a></p>
-<p class="sources">Sources: the history of the 15 Puzzle — Noyes Palmer Chapman of Canastota, New York, the precursor shown as early as 1874, puzzles sold in Hartford and Boston by December 1879, the 1880 craze, Chapman's rejected patent application of 21 February 1880, Sam Loyd's claim from 1891 and his $1,000 prize for the swapped 14–15 position, and Johnson and Story's 1879 proof that half of all arrangements are unsolvable — was checked against Wikipedia's "15 puzzle" article. The rules, levels and scoring above follow our version's play. The Brain Games version was built in-house for this site.</p></article>
+<p><a class="btn" href="/#play-puzzle15">Play 15 Puzzle now — free, no download</a></p>
+<section class="related" aria-label="Related games and articles"><h2>Keep playing &amp; reading</h2><ul><li><a href="/blog/sudoku">Sudoku: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/merge-2048">Merge 2048: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/breakout">Breakout: How to Play, Tips &amp; Tricks</a></li><li>Play <a href="/#play-merge">Merge 2048</a> free on The Brain Games</li><li>Play <a href="/#play-sudoku">Sudoku</a> free on The Brain Games</li><li>Play <a href="/#play-candy">Candy Blocks</a> free on The Brain Games</li></ul></section>
+    <p class="sources">Sources: the history of the 15 Puzzle — Noyes Palmer Chapman of Canastota, New York, the precursor shown as early as 1874, puzzles sold in Hartford and Boston by December 1879, the 1880 craze, Chapman's rejected patent application of 21 February 1880, Sam Loyd's claim from 1891 and his $1,000 prize for the swapped 14–15 position, and Johnson and Story's 1879 proof that half of all arrangements are unsolvable — was checked against <a href="https://en.wikipedia.org/wiki/15_puzzle" target="_blank" rel="noopener">Wikipedia's "15 puzzle" article</a>. The rules, levels and scoring above follow our version's play. The Brain Games version was built in-house for this site.</p></article>
 </main>
 
 <footer>
   <div class="wrap">
-    <span class="foot-brand"><img class="foot-logo" src="../assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — eighteen mini games on one website.</span></span>
+    <span class="foot-brand"><img class="foot-logo" src="../assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — nineteen mini games on one website.</span></span>
     <nav class="foot-links">
       <a href="/">Home</a>
+      <a href="/#blog">Blog</a>
       <a href="/privacy-policy">Privacy Policy</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
     </nav>
   </div>
+  <div class="wrap"><nav class="foot-games" aria-label="All games"><span>All Games</span><a href="/#play-quiz">Daily Quiz</a><a href="/#play-memory">Memory Match</a><a href="/#play-math">Quick Math Racer</a><a href="/#play-candy">Candy Blocks</a><a href="/#play-spell">Spelling Bee</a><a href="/#play-typing">Typing Sprint</a><a href="/#play-reaction">Reaction Rush</a><a href="/#play-ttt">Tic Tac Toe</a><a href="/#play-snake">Snake Classic</a><a href="/#play-color">Colour Trap</a><a href="/#play-ludo">Ludo vs AI</a><a href="/#play-arrow">Arrow Out</a><a href="/#play-merge">Merge 2048</a><a href="/#play-mines">Minesweeper</a><a href="/#play-breakout">Breakout</a><a href="/#play-simon">Simon</a><a href="/#play-whack">Whack-a-Mole</a><a href="/#play-puzzle15">15 Puzzle</a><a href="/#play-sudoku">Sudoku</a></nav></div>
 </footer>
 </body>
 </html>
