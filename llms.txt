@@ -1,0 +1,45 @@
+# The Brain Games
+
+> Nineteen quick focus, memory and logic games in one free website. No download, no account. Made for your phone, with levels, scores and streaks.
+
+Website: https://www.thebraingames.online/
+
+## Games (19)
+
+- [Daily Quiz](https://www.thebraingames.online/#play-quiz)
+- [Memory Match](https://www.thebraingames.online/#play-memory)
+- [Quick Math Racer](https://www.thebraingames.online/#play-math)
+- [Candy Blocks](https://www.thebraingames.online/#play-candy)
+- [Spelling Bee](https://www.thebraingames.online/#play-spell)
+- [Typing Sprint](https://www.thebraingames.online/#play-typing)
+- [Reaction Rush](https://www.thebraingames.online/#play-reaction)
+- [Tic Tac Toe](https://www.thebraingames.online/#play-ttt)
+- [Snake Classic](https://www.thebraingames.online/#play-snake)
+- [Colour Trap](https://www.thebraingames.online/#play-color)
+- [Ludo vs AI](https://www.thebraingames.online/#play-ludo)
+- [Arrow Out](https://www.thebraingames.online/#play-arrow)
+- [Merge 2048](https://www.thebraingames.online/#play-merge)
+- [Minesweeper](https://www.thebraingames.online/#play-mines)
+- [Breakout](https://www.thebraingames.online/#play-breakout)
+- [Simon](https://www.thebraingames.online/#play-simon)
+- [Whack-a-Mole](https://www.thebraingames.online/#play-whack)
+- [15 Puzzle](https://www.thebraingames.online/#play-puzzle15)
+- [Sudoku](https://www.thebraingames.online/#play-sudoku)
+
+## Blog
+
+- [Sudoku: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/sudoku)
+- [Merge 2048: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/merge-2048)
+- [Minesweeper: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/minesweeper)
+- [Breakout: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/breakout)
+- [Simon: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/simon)
+- [Whack-a-Mole: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/whack-a-mole)
+- [15 Puzzle: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/15-puzzle)
+- [GTA 6: Release Date, Price, Platforms & Story](https://www.thebraingames.online/blog/gta-6)
+- [The Game Awards 2026: Date, Start Time, Nominees & How to Watch](https://www.thebraingames.online/blog/the-game-awards-2026)
+
+## Pages
+
+- [About](https://www.thebraingames.online/about)
+- [Contact](https://www.thebraingames.online/contact)
+- [Privacy Policy](https://www.thebraingames.online/privacy-policy)
