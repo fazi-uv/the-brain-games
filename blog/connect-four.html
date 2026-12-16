@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="../favicon.ico" sizes="any" />
+<link rel="shortcut icon" href="../favicon.ico" />
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+<title>Connect Four Is Now on The Brain Games: How to Play, Tips &amp; Tricks to Beat the Computer</title>
+<meta name="description" content="Connect Four is the newest game on The Brain Games — the 1974 disc-dropping classic rebuilt for your phone. How to play with touch and keyboard, three computer levels, scoring, and five tips that actually work." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#05060A" />
+<link rel="canonical" href="https://www.thebraingames.online/blog/connect-four" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Connect Four Is Now on The Brain Games: How to Play, Tips &amp; Tricks to Beat the Computer" />
+<meta property="og:description" content="Connect Four is the newest game on The Brain Games — the 1974 disc-dropping classic rebuilt for your phone. How to play with touch and keyboard, three computer levels, scoring, and five tips that actually work." />
+<meta property="og:url" content="https://www.thebraingames.online/blog/connect-four" />
+<meta property="og:image" content="https://www.thebraingames.online/apple-touch-icon.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Connect Four Is Now on The Brain Games: How to Play, Tips &amp; Tricks to Beat the Computer" />
+<meta name="twitter:description" content="Connect Four is the newest game on The Brain Games — the 1974 disc-dropping classic rebuilt for your phone. How to play with touch and keyboard, three computer levels, scoring, and five tips that actually work." />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Connect Four Is Now on The Brain Games: How to Play, Tips and Tricks to Beat the Computer", "url": "https://www.thebraingames.online/blog/connect-four", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "inLanguage": "en", "author": {"@type": "Organization", "name": "The Brain Games", "url": "https://www.thebraingames.online/"}, "publisher": {"@type": "Organization", "name": "The Brain Games", "url": "https://www.thebraingames.online/"}, "description": "Connect Four is the newest game on The Brain Games \u2014 the 1974 disc-dropping classic rebuilt for your phone. How to play with touch and keyboard, three computer levels, scoring, and five tips that actually work."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: dark;
+    --bg:#05060A;
+    --ink:#F5F7FA; --body:#B4BCC7; --muted:#828D9B;
+    --red:#FF4655; --red-deep:#D92B3A;
+    --glass:rgba(255,255,255,.055); --glass2:rgba(255,255,255,.095);
+    --brd:rgba(255,255,255,.13); --brd2:rgba(255,255,255,.22);
+    --shadow:0 18px 42px rgba(0,0,0,.5);
+    --inset:inset 0 1px 0 rgba(255,255,255,.13);
+    --radius:14px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{margin:0;color:var(--body);font-family:"Barlow",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;font-size:16.5px;
+    background:
+      radial-gradient(640px 420px at 10% -6%, rgba(255,70,85,.22), rgba(255,70,85,0) 62%),
+      radial-gradient(760px 520px at 98% 20%, rgba(255,70,85,.10), rgba(255,70,85,0) 60%),
+      radial-gradient(900px 640px at 50% 118%, rgba(255,70,85,.13), rgba(255,70,85,0) 62%),
+      radial-gradient(1000px 500px at 50% -10%, rgba(255,255,255,.05), rgba(255,255,255,0) 60%),
+      var(--bg);
+    background-attachment:fixed;
+  }
+  h1,h2,h3{font-family:"Oswald","Barlow",sans-serif;line-height:1.08;margin:0;color:var(--ink);text-transform:uppercase}
+  a{color:#fff}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 18px}
+  .glass{background:var(--glass);border:1px solid var(--brd);box-shadow:var(--inset), var(--shadow);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%)}
+  .topbar{position:sticky;top:0;z-index:40;background:rgba(6,7,11,.62);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border-bottom:1px solid rgba(255,255,255,.09);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .topbar-in{display:flex;align-items:center;gap:14px;min-height:64px;padding-top:6px;padding-bottom:6px}
+  .logo{display:flex;align-items:center;gap:11px;font-family:"Oswald",sans-serif;font-weight:700;font-size:25px;letter-spacing:.6px;text-transform:uppercase;color:var(--ink);text-decoration:none;min-height:48px}
+  .logo em{font-style:normal;color:var(--red)}
+  .logo-mark{width:40px;height:40px;border-radius:10px;display:block;object-fit:cover;border:1px solid rgba(255,255,255,.16)}
+  .topnav{margin-left:auto;display:flex;align-items:center;gap:2px}
+  .topnav a{color:var(--body);text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.8px;text-transform:uppercase;padding:10px 12px;min-height:48px;display:inline-flex;align-items:center}
+  .topnav a:hover{color:#fff}
+  .page{margin-top:34px;border-radius:var(--radius);padding:34px 30px 38px}
+  .kicker{display:block;font-family:"Oswald",sans-serif;font-weight:700;font-size:14px;letter-spacing:2px;color:var(--red);margin-bottom:10px;text-transform:uppercase}
+  .page h1{font-size:clamp(32px,5vw,50px);font-weight:700;letter-spacing:.5px}
+  .page h1 .hl{color:var(--red)}
+  .meta-line{color:var(--muted);font-size:14.5px;font-weight:600;letter-spacing:.4px;margin:14px 0 0}
+  .hero-art{margin:24px 0 6px;border-radius:12px;overflow:hidden;border:1px solid var(--brd);box-shadow:var(--shadow)}
+  .hero-art svg{display:block;width:100%;height:auto}
+  .page .lede{font-size:18.5px;color:var(--body);font-weight:500;line-height:1.6;margin:18px 0 0;max-width:66ch}
+  .page h2{font-size:23px;font-weight:600;letter-spacing:.5px;margin:32px 0 10px}
+  .page h3{font-size:18px;font-weight:600;letter-spacing:.5px;margin:20px 0 6px;text-transform:none}
+  .page p{line-height:1.7;margin:0 0 14px;max-width:72ch}
+  .page ul{line-height:1.7;margin:0 0 14px;padding-left:22px;max-width:72ch}
+  .page li{margin-bottom:6px}
+  .facts{background:var(--glass2);border:1px solid var(--brd);border-radius:10px;padding:18px 20px;margin:22px 0}
+  .facts h2{margin-top:0}
+  .facts table{border-collapse:collapse;width:100%;max-width:640px}
+  .facts td{padding:7px 10px 7px 0;vertical-align:top;line-height:1.5}
+  .facts td:first-child{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.6px;text-transform:uppercase;font-size:14px;color:var(--ink);white-space:nowrap;padding-right:18px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;min-height:52px;color:#fff;background:linear-gradient(180deg,#FF7280,#FF4655 52%,#DE3341);border:1px solid rgba(255,255,255,.25);padding:13px 24px;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;font-size:15px;border-radius:10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55), 0 14px 30px rgba(255,70,85,.38);margin-top:10px}
+  .faq p{margin-bottom:16px}
+  .sources{color:var(--muted);font-size:14.5px;border-top:1px solid rgba(255,255,255,.09);padding-top:16px;margin-top:26px}
+  footer{margin-top:52px;background:rgba(255,255,255,.03);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--body);border-top:1px solid rgba(255,255,255,.09);padding:26px 0 calc(30px + env(safe-area-inset-bottom));font-weight:500;font-size:14.5px}
+  footer .wrap{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+  footer b{color:#fff;font-family:"Oswald",sans-serif;letter-spacing:.6px;text-transform:uppercase}
+  .foot-brand{display:inline-flex;align-items:center;gap:9px}
+  .foot-logo{width:26px;height:26px;border-radius:7px;display:block;object-fit:cover;border:1px solid rgba(255,255,255,.16)}
+  .foot-links{display:flex;gap:18px;flex-wrap:wrap}
+  .foot-links a{color:var(--body);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.8px;text-transform:uppercase}
+  .foot-links a:hover{color:#fff}
+  @media (max-width:640px){ .topnav a{padding:10px 8px;font-size:13px} .page{padding:26px 20px 30px} .facts td:first-child{white-space:normal} }
+.foot-games{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;width:100%;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}.foot-games>span{font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:#fff;font-size:12px}.foot-games a{color:var(--body);text-decoration:none;font-weight:600}.foot-games a:hover{color:#fff;text-decoration:underline}.related{margin-top:34px}.related ul{margin:10px 0 0;padding-left:20px;line-height:1.9}.sources a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="logo" href="/">
+      <img class="logo-mark" src="../assets/logo.png" alt="The Brain Games logo" width="40" height="40" />
+      The Brain <em>Games</em>
+    </a>
+    <nav class="topnav">
+      <a href="/">All Games</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="page glass"><p class="kicker">// From the Blog — New Game</p>
+<h1>Connect Four Is Now on <span class="hl">The Brain Games</span>: How to Play, Tips &amp; Tricks to Beat the Computer</h1>
+<p class="meta-line">Published 16 December 2026 · The Brain Games Blog</p>
+<div class="hero-art" role="img" aria-label="A Connect Four board with seven columns and six rows, red and amber discs dropped in, and four red discs connected diagonally">
+<svg viewBox="0 0 1200 380" aria-hidden="true" focusable="false">
+<defs><radialGradient id="c4g" cx="50%" cy="40%" r="80%"><stop offset="0%" stop-color="#2a1016"/><stop offset="100%" stop-color="#0b0d12"/></radialGradient></defs>
+<rect width="1200" height="380" fill="url(#c4g)"/>
+<rect x="370" y="40" width="460" height="310" rx="18" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.25)" stroke-width="2"/>
+<g stroke="rgba(255,255,255,.18)" stroke-width="2">
+<circle cx="420" cy="85" r="24" fill="rgba(0,0,0,.5)"/><circle cx="485" cy="85" r="24" fill="rgba(0,0,0,.5)"/><circle cx="550" cy="85" r="24" fill="rgba(0,0,0,.5)"/><circle cx="615" cy="85" r="24" fill="#FF4655"/><circle cx="680" cy="85" r="24" fill="rgba(0,0,0,.5)"/><circle cx="745" cy="85" r="24" fill="rgba(0,0,0,.5)"/><circle cx="810" cy="85" r="24" fill="rgba(0,0,0,.5)"/>
+<circle cx="420" cy="140" r="24" fill="rgba(0,0,0,.5)"/><circle cx="485" cy="140" r="24" fill="rgba(0,0,0,.5)"/><circle cx="550" cy="140" r="24" fill="#FF4655"/><circle cx="615" cy="140" r="24" fill="#FFB020"/><circle cx="680" cy="140" r="24" fill="rgba(0,0,0,.5)"/><circle cx="745" cy="140" r="24" fill="rgba(0,0,0,.5)"/><circle cx="810" cy="140" r="24" fill="rgba(0,0,0,.5)"/>
+<circle cx="420" cy="195" r="24" fill="rgba(0,0,0,.5)"/><circle cx="485" cy="195" r="24" fill="#FF4655"/><circle cx="550" cy="195" r="24" fill="#FFB020"/><circle cx="615" cy="195" r="24" fill="#FFB020"/><circle cx="680" cy="195" r="24" fill="rgba(0,0,0,.5)"/><circle cx="745" cy="195" r="24" fill="rgba(0,0,0,.5)"/><circle cx="810" cy="195" r="24" fill="rgba(0,0,0,.5)"/>
+<circle cx="420" cy="250" r="24" fill="#FF4655"/><circle cx="485" cy="250" r="24" fill="#FFB020"/><circle cx="550" cy="250" r="24" fill="#FF4655"/><circle cx="615" cy="250" r="24" fill="#FFB020"/><circle cx="680" cy="250" r="24" fill="#FF4655"/><circle cx="745" cy="250" r="24" fill="rgba(0,0,0,.5)"/><circle cx="810" cy="250" r="24" fill="rgba(0,0,0,.5)"/>
+<circle cx="420" cy="305" r="24" fill="#FFB020"/><circle cx="485" cy="305" r="24" fill="#FF4655"/><circle cx="550" cy="305" r="24" fill="#FFB020"/><circle cx="615" cy="305" r="24" fill="#FF4655"/><circle cx="680" cy="305" r="24" fill="#FFB020"/><circle cx="745" cy="305" r="24" fill="#FF4655"/><circle cx="810" cy="305" r="24" fill="#FFB020"/>
+</g>
+<line x1="420" y1="250" x2="615" y2="85" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<text x="600" y="372" text-anchor="middle" font-family="Oswald,sans-serif" font-size="17" letter-spacing="3" fill="#FF8A94">DROP · BLOCK · CONNECT FOUR</text>
+</svg>
+</div>
+<p class="lede">The 20th game on The Brain Games is here, and it is one you already know how to play: Connect Four, the disc-dropping duel where gravity does half the work and your opponent does the rest. Drop red discs into a seven-column board, line up four before the computer lines up its amber four, and climb from a casual opponent to a genuinely sharp one. It takes thirty seconds to learn and — as the mathematicians will tell you — a lifetime to master.</p>
+<h2>What Connect Four is</h2>
+<p>The board is a standing grid, seven columns wide and six rows tall. On your turn you choose a column and your disc falls to the lowest empty slot in it — you never place a disc exactly where you want, only above whatever is already there. First to connect four of their own discs in a row — horizontally, vertically or diagonally — wins. If all 42 slots fill with no four in a row, the game is a draw.</p>
+<p>The familiar game was created by toy designer Howard Wexler, with Ned Strongin also credited as a designer, and first sold under the Connect Four name by Milton Bradley in February 1974. Hasbro, which bought Milton Bradley in 1984, publishes it today. The idea proved deeper than it looks: in October 1988 the game was solved independently by James Dow Allen and by Victor Allis, who proved that with perfect play the first player always wins — and that the centre column is the only winning opening move. Our version is built from scratch for this site, with you moving first as red against the computer's amber.</p>
+<div class="facts"><h2>Quick facts</h2><table>
+<tr><td>Board</td><td>7 columns × 6 rows, 42 slots</td></tr>
+<tr><td>You play</td><td>Red discs, and you move first</td></tr>
+<tr><td>Computer</td><td>Amber discs, three levels: Casual, Careful, Sharp</td></tr>
+<tr><td>Win</td><td>Four of your discs in a row — across, down or diagonally</td></tr>
+<tr><td>First sold</td><td>February 1974, by Milton Bradley</td></tr>
+</table></div>
+<h2>How to play</h2>
+<p>Tap any column — or the arrow above it — and your red disc drops in. The computer answers with an amber disc a moment later. The winning four lights up when the game ends, so you can always see the line that beat you (or the one you built). On a keyboard, the number keys drop straight into a column, and the arrow keys move the highlighted column before you commit.</p>
+<div class="facts"><table>
+<tr><td>Tap / click a column</td><td>Drop your red disc into that column</td></tr>
+<tr><td>Keys 1–7</td><td>Drop into columns 1 to 7 from the left</td></tr>
+<tr><td>← → + Enter / Space</td><td>Move the highlighted column, then drop</td></tr>
+<tr><td>R or New Game</td><td>Clear the board and play again at the same level</td></tr>
+<tr><td>Next Level</td><td>Appears after a win — face the sharper computer</td></tr>
+</table></div>
+<p>There are three levels. <strong>Casual</strong> plays loosely and often misses a block, so it is the place to learn. <strong>Careful</strong> takes its wins, blocks yours, and looks a few moves ahead. <strong>Sharp</strong> searches deeper still and punishes the classic mistakes — the unblocked three, the disc dropped directly under your opponent's winning slot. Win a level to unlock the next, and every win is added to your saved win count on this device.</p>
+<h2>Five tips that actually work</h2>
+<p><strong>1. Start in the centre.</strong> The middle column touches more possible fours than any other — every horizontal and diagonal line worth building runs near it. It is no accident that the solved game says the centre is the only winning first move. Open there, and fight to keep the centre column yours.</p>
+<p><strong>2. Block the three, every time.</strong> Most losses are not brilliant traps; they are an amber three-in-a-row with an open end that nobody blocked. Before every move, scan for three amber discs with an empty slot at either end — including diagonals, which are the easiest to miss. If you can win this turn, win; otherwise, block.</p>
+<p><strong>3. Build two threats at once.</strong> A single three can be blocked. Two separate threes, each needing a block in a different column, cannot — the computer only gets one disc per turn. This "double threat" is how most Connect Four games are actually won, so aim your building at positions where one disc creates two lines.</p>
+<p><strong>4. Mind the slot under the winning slot.</strong> A threat only matters if the winning slot is playable — that is, if the space below it is filled. Dropping your disc into a column can fill the space under your opponent's winning slot and hand them the game on the next move. Before you play a column, check what your disc makes playable for amber.</p>
+<p><strong>5. Play odd and even rows deliberately.</strong> Because you move first, your discs tend to land on the odd rows from the bottom (1st, 3rd, 5th) and the computer's on the even rows. A threat sitting on your row is one you can complete; a threat on the computer's row is one they will complete first. When a line is building high on the board, count the row before you invest discs in it.</p>
+<h2>Why it trains your brain</h2>
+<p>Connect Four is a compact lesson in planning under opposition. Every move does three things at once: it builds your line, it may block the computer's, and it changes what the next disc in that column can do. Holding those three effects in mind — while scanning rows, columns and both diagonals for threes — is exactly the working-memory and pattern-spotting work behind chess-like thinking, but in a game that fits in a coffee break. It also teaches a transferable habit: check what your move <em>allows</em>, not just what it achieves. The disc under the winning slot has ended more games than any brilliant combination.</p>
+<h2>FAQ</h2>
+<p><strong>Is Connect Four free to play?</strong><br />Yes — free on The Brain Games, no account and no download. It runs in your browser on phone and computer.</p>
+<p><strong>Who moves first?</strong><br />You do, as red. That is a real advantage: perfect play from the first player is a proven win, which is why the Sharp computer still has to work hard.</p>
+<p><strong>Can I play on my phone?</strong><br />Yes. Tap a column and your disc drops in. The columns are big touch targets, and the board fits a phone screen.</p>
+<p><strong>What are the three levels?</strong><br />Casual plays loosely, Careful blocks and plans a few moves ahead, and Sharp searches deeper and punishes mistakes. Win one level to unlock the next.</p>
+<p><strong>Can the game end in a draw?</strong><br />Yes. If all 42 slots fill and neither side has four in a row, it is a draw — tap New Game for the rematch.</p>
+<p><strong>Who invented Connect Four?</strong><br />Howard Wexler created it, with Ned Strongin also credited as a designer; Milton Bradley first sold it in February 1974. Hasbro owns it today.</p>
+<p><a class="btn" href="https://www.thebraingames.online/#games">Play Connect Four now — free, no download</a></p>
+<section class="related" aria-label="Related games and articles"><h2>Keep playing &amp; reading</h2><ul><li><a href="/blog/sudoku">Sudoku: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/15-puzzle">15 Puzzle: How to Play, Tips &amp; Tricks</a></li><li><a href="/blog/merge-2048">Merge 2048: How to Play, Tips &amp; Tricks</a></li><li>Play <a href="/#play-ttt">Tic Tac Toe</a> free on The Brain Games</li><li>Play <a href="/#play-ludo">Ludo vs AI</a> free on The Brain Games</li><li>Play <a href="/#play-sudoku">Sudoku</a> free on The Brain Games</li></ul></section>
+<p class="sources">Sources: the history of Connect Four — Howard Wexler as creator with Ned Strongin also credited as a designer, first sold under the Connect Four name by Milton Bradley in February 1974, Hasbro acquiring Milton Bradley in 1984, and the game being solved independently in October 1988 by James Dow Allen and Victor Allis, proving a first-player win with the centre column as the only winning opening — was checked against <a href="https://en.wikipedia.org/wiki/Connect_Four" target="_blank" rel="noopener">Wikipedia's Connect Four article</a> and published histories of the game. The rules, levels and scoring above follow our version's play. The Brain Games version was built in-house for this site; Connect Four is a trademark of Hasbro.</p>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="foot-brand"><img class="foot-logo" src="../assets/logo.png" alt="The Brain Games logo" width="26" height="26" /><span><b>The Brain Games</b> — twenty mini games on one website.</span></span>
+    <nav class="foot-links">
+      <a href="/">Home</a>
+      <a href="/#blog">Blog</a>
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+  <div class="wrap"><nav class="foot-games" aria-label="All games"><span>All Games</span><a href="/#play-quiz">Daily Quiz</a><a href="/#play-memory">Memory Match</a><a href="/#play-math">Quick Math Racer</a><a href="/#play-candy">Candy Blocks</a><a href="/#play-spell">Spelling Bee</a><a href="/#play-typing">Typing Sprint</a><a href="/#play-reaction">Reaction Rush</a><a href="/#play-ttt">Tic Tac Toe</a><a href="/#play-snake">Snake Classic</a><a href="/#play-color">Colour Trap</a><a href="/#play-ludo">Ludo vs AI</a><a href="/#play-arrow">Arrow Out</a><a href="/#play-merge">Merge 2048</a><a href="/#play-mines">Minesweeper</a><a href="/#play-breakout">Breakout</a><a href="/#play-simon">Simon</a><a href="/#play-whack">Whack-a-Mole</a><a href="/#play-puzzle15">15 Puzzle</a><a href="/#play-sudoku">Sudoku</a><a href="/#play-connect4">Connect Four</a></nav></div>
+</footer>
+</body>
+</html>
