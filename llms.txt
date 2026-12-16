@@ -1,10 +1,10 @@
 # The Brain Games
 
-> Nineteen quick focus, memory and logic games in one free website. No download, no account. Made for your phone, with levels, scores and streaks.
+> Twenty quick focus, memory and logic games in one free website. No download, no account. Made for your phone, with levels, scores and streaks.
 
 Website: https://www.thebraingames.online/
 
-## Games (19)
+## Games (20)
 
 - [Daily Quiz](https://www.thebraingames.online/#play-quiz)
 - [Memory Match](https://www.thebraingames.online/#play-memory)
@@ -25,9 +25,11 @@ Website: https://www.thebraingames.online/
 - [Whack-a-Mole](https://www.thebraingames.online/#play-whack)
 - [15 Puzzle](https://www.thebraingames.online/#play-puzzle15)
 - [Sudoku](https://www.thebraingames.online/#play-sudoku)
+- [Connect Four](https://www.thebraingames.online/#play-connect4)
 
 ## Blog
 
+- [Connect Four: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/connect-four)
 - [Sudoku: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/sudoku)
 - [Merge 2048: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/merge-2048)
 - [Minesweeper: How to Play, Tips & Tricks](https://www.thebraingames.online/blog/minesweeper)
