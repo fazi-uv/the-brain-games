@@ -4,28 +4,36 @@
 
 Website: https://www.thebraingames.online/
 
+## Key facts
+
+- 20 free browser games on one page; each game takes about 1-3 minutes.
+- No download, no install and no sign-up or account needed.
+- Touch-first design; plays on any phone or computer in the web browser.
+- Levels, personal best scores and streaks are saved on the player's own device.
+- 10 blog articles: game guides with how-to-play instructions and tips, plus gaming news.
+
 ## Games (20)
 
-- [Daily Quiz](https://www.thebraingames.online/#play-quiz)
-- [Memory Match](https://www.thebraingames.online/#play-memory)
-- [Quick Math Racer](https://www.thebraingames.online/#play-math)
-- [Candy Blocks](https://www.thebraingames.online/#play-candy)
-- [Spelling Bee](https://www.thebraingames.online/#play-spell)
-- [Typing Sprint](https://www.thebraingames.online/#play-typing)
-- [Reaction Rush](https://www.thebraingames.online/#play-reaction)
-- [Tic Tac Toe](https://www.thebraingames.online/#play-ttt)
-- [Snake Classic](https://www.thebraingames.online/#play-snake)
-- [Colour Trap](https://www.thebraingames.online/#play-color)
-- [Ludo vs AI](https://www.thebraingames.online/#play-ludo)
-- [Arrow Out](https://www.thebraingames.online/#play-arrow)
-- [Merge 2048](https://www.thebraingames.online/#play-merge)
-- [Minesweeper](https://www.thebraingames.online/#play-mines)
-- [Breakout](https://www.thebraingames.online/#play-breakout)
-- [Simon](https://www.thebraingames.online/#play-simon)
-- [Whack-a-Mole](https://www.thebraingames.online/#play-whack)
-- [15 Puzzle](https://www.thebraingames.online/#play-puzzle15)
-- [Sudoku](https://www.thebraingames.online/#play-sudoku)
-- [Connect Four](https://www.thebraingames.online/#play-connect4)
+- [Daily Quiz](https://www.thebraingames.online/#play-quiz): Five-question daily general-knowledge quiz with a timer and score.
+- [Memory Match](https://www.thebraingames.online/#play-memory): Flip cards and match pairs to train visual memory.
+- [Quick Math Racer](https://www.thebraingames.online/#play-math): Fast arithmetic questions against the clock.
+- [Candy Blocks](https://www.thebraingames.online/#play-candy): Place blocks and clear lines in a colourful puzzle.
+- [Spelling Bee](https://www.thebraingames.online/#play-spell): Choose the correct spelling of each word.
+- [Typing Sprint](https://www.thebraingames.online/#play-typing): Type the shown text quickly and accurately.
+- [Reaction Rush](https://www.thebraingames.online/#play-reaction): Tap as fast as you can when the signal appears.
+- [Tic Tac Toe](https://www.thebraingames.online/#play-ttt): Classic noughts and crosses against the computer.
+- [Snake Classic](https://www.thebraingames.online/#play-snake): Guide the snake, eat food and grow without crashing.
+- [Colour Trap](https://www.thebraingames.online/#play-color): Match the word to its colour, not what it says (Stroop test).
+- [Ludo vs AI](https://www.thebraingames.online/#play-ludo): Play Ludo against the computer.
+- [Arrow Out](https://www.thebraingames.online/#play-arrow): Guide the arrow out of the maze.
+- [Merge 2048](https://www.thebraingames.online/#play-merge): Slide and merge numbered tiles to reach the 2048 tile.
+- [Minesweeper](https://www.thebraingames.online/#play-mines): Use number clues to find every mine without detonating one.
+- [Breakout](https://www.thebraingames.online/#play-breakout): Bounce the ball off the paddle to break every brick.
+- [Simon](https://www.thebraingames.online/#play-simon): Watch the colour pattern and repeat it from memory.
+- [Whack-a-Mole](https://www.thebraingames.online/#play-whack): Tap moles as they pop up before they disappear.
+- [15 Puzzle](https://www.thebraingames.online/#play-puzzle15): Slide numbered tiles into order on a 4x4 grid.
+- [Sudoku](https://www.thebraingames.online/#play-sudoku): Fill the 9x9 grid so every row, column and box has 1-9.
+- [Connect Four](https://www.thebraingames.online/#play-connect4): Drop discs to get four in a row before the computer.
 
 ## Blog
 
